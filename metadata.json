@@ -1,0 +1,6 @@
+{
+  "name": "FolioMatch",
+  "description": "An intelligent content-based book recommendation system powered by TF-IDF vectorization and cosine similarity, featuring interactive discovery, reading history tracking, and exportable Python/Streamlit source files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
